@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — CVPilot AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #0F2FA8;
+  --blue: #1A3AB8;
+  --mid: #2A4FD4;
+  --teal: #4DFFB4;
+  --teal-bg: rgba(77,255,180,0.10);
+  --teal-bd: rgba(77,255,180,0.22);
+  --bg: #F4F6FF;
+  --card: #FFFFFF;
+  --txt: #0D1640;
+  --txt2: #4A5580;
+  --txt3: #8A93B8;
+  --border: rgba(42,79,212,0.10);
+  --border2: rgba(42,79,212,0.20);
+  --r: 14px;
+  --r-sm: 9px;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--txt);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+/* HEADER */
+.hdr {
+  background: var(--navy);
+  position: sticky; top: 0; z-index: 99;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+.hdr-in {
+  max-width: 860px; margin: 0 auto;
+  padding: 0 20px; height: 60px;
+  display: flex; align-items: center; gap: 10px;
+}
+.hdr-logo {
+  width: 32px; height: 32px; border-radius: 8px;
+  background: var(--mid);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Sora', sans-serif; font-weight: 700;
+  font-size: 12px; color: white; flex-shrink: 0;
+}
+.hdr-name {
+  font-family: 'Sora', sans-serif; font-weight: 700;
+  font-size: 16px; color: white;
+}
+.hdr-name em { color: var(--teal); font-style: normal; }
+.hdr-tag {
+  margin-left: auto; font-size: 11px; font-weight: 500;
+  color: var(--teal); background: var(--teal-bg);
+  border: 1px solid var(--teal-bd);
+  padding: 3px 10px; border-radius: 20px;
+}
+
+/* HERO */
+.hero {
+  background: var(--navy);
+  padding: 52px 20px 64px;
+  text-align: center;
+}
+.hero-icon {
+  width: 68px; height: 68px; border-radius: 18px;
+  background: var(--mid);
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 18px;
+  border: 2px solid var(--teal-bd);
+  font-family: 'Sora', sans-serif; font-weight: 900;
+  font-size: 22px; color: white; letter-spacing: -1px;
+}
+.hero h1 {
+  font-family: 'Sora', sans-serif; font-weight: 700;
+  font-size: clamp(24px, 5vw, 36px);
+  color: white; letter-spacing: -0.6px; line-height: 1.2;
+  margin-bottom: 10px;
+}
+.hero h1 span { color: var(--teal); }
+.hero-sub {
+  font-size: 14px; color: rgba(255,255,255,0.50);
+  max-width: 380px; margin: 0 auto 24px; font-weight: 300;
+}
+.hero-date {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 12.5px; color: rgba(255,255,255,0.38);
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.09);
+  padding: 7px 16px; border-radius: 30px;
+}
+.hero-date strong { color: rgba(255,255,255,0.7); font-weight: 500; }
+.dot { width: 5px; height: 5px; border-radius: 50%; background: var(--teal); }
+
+/* BODY */
+.body { max-width: 860px; margin: 0 auto; padding: 40px 20px 80px; }
+
+/* TOC */
+.toc {
+  background: var(--navy); border-radius: var(--r);
+  padding: 26px 28px; margin-bottom: 36px;
+  border: 1px solid rgba(77,255,180,0.12);
+}
+.toc-label {
+  font-family: 'Sora', sans-serif; font-size: 11px;
+  font-weight: 600; letter-spacing: 1.2px;
+  text-transform: uppercase; color: var(--teal);
+  margin-bottom: 16px;
+}
+.toc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 2px 12px;
+}
+.toc-grid a {
+  font-size: 13px; color: rgba(255,255,255,0.55);
+  text-decoration: none; padding: 5px 0;
+  display: flex; align-items: center; gap: 8px;
+  transition: color 0.2s;
+}
+.toc-grid a:hover { color: var(--teal); }
+.toc-n { font-size: 10px; color: rgba(77,255,180,0.4); font-weight: 600; min-width: 18px; }
+
+/* SECTION CARDS */
+.sec {
+  background: var(--card); border-radius: var(--r);
+  border: 1px solid var(--border);
+  padding: 30px 32px; margin-bottom: 16px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.sec:hover { border-color: var(--border2); box-shadow: 0 6px 28px rgba(15,47,168,0.09); }
+.sec-hdr {
+  display: flex; align-items: flex-start; gap: 14px;
+  margin-bottom: 18px; padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+.sec-num {
+  width: 32px; height: 32px; border-radius: 8px;
+  background: var(--navy); color: var(--teal);
+  font-family: 'Sora', sans-serif; font-size: 12px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; margin-top: 2px;
+}
+.sec-title {
+  font-family: 'Sora', sans-serif; font-size: 18px;
+  font-weight: 700; color: var(--txt); letter-spacing: -0.3px;
+}
+.sec-body p { font-size: 14.5px; color: var(--txt2); margin-bottom: 12px; }
+.sec-body p:last-child { margin-bottom: 0; }
+.sec-body h3 {
+  font-family: 'Sora', sans-serif; font-size: 13px; font-weight: 600;
+  color: var(--txt); margin: 20px 0 8px;
+}
+ul.pl { list-style: none; margin: 10px 0 14px; display: flex; flex-direction: column; gap: 5px; }
+ul.pl li {
+  font-size: 14px; color: var(--txt2);
+  display: flex; align-items: flex-start; gap: 9px; line-height: 1.6;
+}
+ul.pl li::before {
+  content: ''; width: 5px; height: 5px; border-radius: 50%;
+  background: var(--mid); flex-shrink: 0; margin-top: 7px;
+}
+.box {
+  border-left: 3px solid var(--mid); border-radius: 0 var(--r-sm) var(--r-sm) 0;
+  background: #F0F4FF; padding: 12px 16px;
+  font-size: 13.5px; color: var(--txt2); margin: 14px 0;
+}
+.box.g { background: var(--teal-bg); border-left-color: var(--teal); color: #0D3D28; }
+.box strong { color: var(--txt); font-weight: 500; }
+
+/* CONTACT */
+.contact {
+  background: var(--navy); border-radius: var(--r);
+  padding: 36px 32px; text-align: center;
+  margin-top: 40px; border: 1px solid var(--teal-bd);
+}
+.contact-ico {
+  width: 52px; height: 52px; border-radius: 14px;
+  background: var(--mid); margin: 0 auto 14px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Sora', sans-serif; font-weight: 900;
+  font-size: 18px; color: white; letter-spacing: -1px;
+  border: 1.5px solid var(--teal-bd);
+}
+.contact h3 { font-family: 'Sora', sans-serif; font-size: 18px; font-weight: 700; color: white; margin-bottom: 6px; }
+.contact p { font-size: 13.5px; color: rgba(255,255,255,0.45); margin-bottom: 20px; }
+.contact a {
+  display: inline-flex; align-items: center; gap: 7px;
+  background: var(--teal-bg); border: 1px solid var(--teal-bd);
+  color: var(--teal); text-decoration: none;
+  padding: 10px 22px; border-radius: 30px;
+  font-size: 14px; font-weight: 500; transition: background 0.2s;
+}
+.contact a:hover { background: rgba(77,255,180,0.18); }
+
+/* FOOTER */
+footer {
+  background: var(--navy);
+  border-top: 1px solid rgba(255,255,255,0.06);
+  padding: 24px 20px; text-align: center;
+}
+.ft-brand { font-family: 'Sora', sans-serif; font-size: 14px; font-weight: 700; color: white; margin-bottom: 4px; }
+.ft-brand span { color: var(--teal); }
+.ft-txt { font-size: 12px; color: rgba(255,255,255,0.28); }
+.ft-txt a { color: rgba(255,255,255,0.45); text-decoration: none; }
+.ft-txt a:hover { color: var(--teal); }
+
+@media(max-width:580px){
+  .sec { padding: 20px 18px; }
+  .toc { padding: 20px 18px; }
+  .toc-grid { grid-template-columns: 1fr 1fr; }
+  .contact { padding: 26px 18px; }
+}
+</style>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <div class="hdr-logo">CP</div>
+    <span class="hdr-name">CVPilot <em>AI</em></span>
+    <span class="hdr-tag">Privacy Policy</span>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-icon">CP</div>
+  <h1>Privacy <span>Policy</span></h1>
+  <p class="hero-sub">How we collect, use, and protect your information when you use CVPilot AI.</p>
+  <div class="hero-date">
+    <span class="dot"></span>
+    <strong>Effective Date:</strong>&nbsp;May 17, 2026 &nbsp;·&nbsp; Version 1.0
+  </div>
+</section>
+
+<div class="body">
+
+  <div class="toc">
+    <div class="toc-label">Table of Contents</div>
+    <div class="toc-grid">
+      <a href="#s1"><span class="toc-n">01</span> About CVPilot AI</a>
+      <a href="#s2"><span class="toc-n">02</span> Information We Collect</a>
+      <a href="#s3"><span class="toc-n">03</span> How We Use Your Info</a>
+      <a href="#s4"><span class="toc-n">04</span> AI Services &amp; Content</a>
+      <a href="#s5"><span class="toc-n">05</span> Advertising</a>
+      <a href="#s6"><span class="toc-n">06</span> In-App Purchases</a>
+      <a href="#s7"><span class="toc-n">07</span> Cloud Storage &amp; Sync</a>
+      <a href="#s8"><span class="toc-n">08</span> Data Sharing</a>
+      <a href="#s9"><span class="toc-n">09</span> Data Retention</a>
+      <a href="#s10"><span class="toc-n">10</span> Your Rights</a>
+      <a href="#s11"><span class="toc-n">11</span> Data Security</a>
+      <a href="#s12"><span class="toc-n">12</span> Children's Privacy</a>
+      <a href="#s13"><span class="toc-n">13</span> International Transfers</a>
+      <a href="#s14"><span class="toc-n">14</span> Third-Party Services</a>
+      <a href="#s15"><span class="toc-n">15</span> Account Deletion</a>
+      <a href="#s16"><span class="toc-n">16</span> Your Responsibilities</a>
+      <a href="#s17"><span class="toc-n">17</span> Policy Changes</a>
+      <a href="#s18"><span class="toc-n">18</span> Contact &amp; Consent</a>
+    </div>
+  </div>
+
+  <div class="sec" id="s1">
+    <div class="sec-hdr"><div class="sec-num">01</div><h2 class="sec-title">About CVPilot AI</h2></div>
+    <div class="sec-body">
+      <p>CVPilot AI is an AI-powered resume and career assistant application. By using the application, you agree to the collection and use of information in accordance with this Privacy Policy.</p>
+      <ul class="pl">
+        <li>Create professional resumes and CVs</li>
+        <li>Generate tailored cover letters</li>
+        <li>Improve resume content using AI rewriting</li>
+        <li>Track job applications end-to-end</li>
+        <li>Export resumes as high-quality PDFs</li>
+        <li>Manage all career-related information in one place</li>
+      </ul>
+      <div class="box g">The app includes premium subscriptions, in-app purchases, analytics, advertisements, cloud synchronization, and AI-powered services.</div>
+    </div>
+  </div>
+
+  <div class="sec" id="s2">
+    <div class="sec-hdr"><div class="sec-num">02</div><h2 class="sec-title">Information We Collect</h2></div>
+    <div class="sec-body">
+      <h3>Personal Information</h3>
+      <ul class="pl">
+        <li>Full name, email address, phone number, and professional title</li>
+        <li>Address</li>
+        <li>LinkedIn profile URL and portfolio links</li>
+        <li>Resume, employment history, and educational information</li>
+        <li>Skills, certifications, cover letter content, and job application data</li>
+      </ul>
+      <h3>Account Information</h3>
+      <p>When signing in via Google Sign-In, we may collect your account email, display name, profile photo, and authentication identifiers. Authentication is securely handled by trusted providers.</p>
+      <h3>AI-Generated Content</h3>
+      <p>When you use AI features, we may process resume sections, professional summaries, work experience descriptions, cover letter requests, and career prompts. This may be transmitted securely to third-party AI providers.</p>
+      <h3>Device &amp; Technical Information</h3>
+      <ul class="pl">
+        <li>Device model, Android version, and app version</li>
+        <li>Crash reports, performance diagnostics, and usage statistics</li>
+        <li>Advertising identifiers</li>
+      </ul>
+      <h3>Payment Information</h3>
+      <div class="box"><strong>We do not store payment details.</strong> Purchases are processed securely through Google Play. We never store credit card numbers, debit card details, or banking information.</div>
+    </div>
+  </div>
+
+  <div class="sec" id="s3">
+    <div class="sec-hdr"><div class="sec-num">03</div><h2 class="sec-title">How We Use Your Information</h2></div>
+    <div class="sec-body">
+      <ul class="pl">
+        <li>Create and manage user accounts</li>
+        <li>Generate resumes and cover letters</li>
+        <li>Improve AI-generated suggestions over time</li>
+        <li>Save and sync user resumes across devices</li>
+        <li>Provide customer support</li>
+        <li>Analyze usage trends and improve app performance</li>
+        <li>Prevent abuse and fraud</li>
+        <li>Deliver relevant advertisements to free-tier users</li>
+        <li>Process subscriptions and in-app purchases</li>
+        <li>Send important service notifications</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="sec" id="s4">
+    <div class="sec-hdr"><div class="sec-num">04</div><h2 class="sec-title">AI Services &amp; Content Processing</h2></div>
+    <div class="sec-body">
+      <p>CVPilot AI uses third-party AI providers to power resume rewriting and career assistance features.</p>
+      <ul class="pl">
+        <li>Selected resume content may be securely transmitted to AI providers</li>
+        <li>AI-generated content is automatically generated and may require user review</li>
+        <li>Users remain responsible for reviewing final resume content before submitting job applications</li>
+      </ul>
+      <div class="box">We recommend avoiding inclusion of <strong>highly sensitive personal information</strong> (e.g. national ID numbers, passwords) in resumes or AI prompts.</div>
+    </div>
+  </div>
+
+  <div class="sec" id="s5">
+    <div class="sec-hdr"><div class="sec-num">05</div><h2 class="sec-title">Advertising</h2></div>
+    <div class="sec-body">
+      <p>CVPilot AI displays advertisements to free-tier users via <strong>Google AdMob</strong>. 
+        AdMob may collect advertising identifiers, 
+        device information and interaction data.</p>
+      <p>Advertisements help keep the core app free. Premium subscribers enjoy a completely ad-free experience. You may manage ad preferences through your Google account and Android device settings.</p>
+    </div>
+  </div>
+
+  <div class="sec" id="s6">
+    <div class="sec-hdr"><div class="sec-num">06</div><h2 class="sec-title">In-App Purchases &amp; Subscriptions</h2></div>
+    <div class="sec-body">
+      <p>CVPilot AI offers premium features through monthly and annual subscriptions. Premium includes:</p>
+      <ul class="pl">
+        <li>Advanced AI resume rewriting (unlimited)</li>
+        <li>Premium resume templates</li>
+        <li>Unlimited PDF exports without watermarks</li>
+        <li>ATS optimization tools and scoring</li>
+        <li>Ad-free experience</li>
+        <li>Advanced cover letter generation</li>
+      </ul>
+      <div class="box">Subscriptions automatically renew unless canceled through your <strong>Google Play account settings</strong> before the renewal date.</div>
+    </div>
+  </div>
+
+  <div class="sec" id="s7">
+    <div class="sec-hdr"><div class="sec-num">07</div><h2 class="sec-title">Cloud Storage &amp; Data Synchronization</h2></div>
+    <div class="sec-body">
+      <p>Your resumes and account information are securely stored using Firebase/Google Cloud infrastructure. We apply commercially reasonable security measures to protect stored information.</p>
+      <p>No electronic storage system is completely secure. We encourage users to keep their login credentials private and contact support immediately if they suspect unauthorized access.</p>
+    </div>
+  </div>
+
+ <div class="sec" id="s8">
+  <div class="sec-hdr"><div class="sec-num">08</div><h2 class="sec-title">Data Sharing &amp; Disclosure</h2></div>
+  <div class="sec-body">
+    <div class="box g"><strong>We do not disclose or share your data and information under any circumstances.</strong> Your data remains strictly private and is never shared with any third party for any reason.</div>
+  </div>
+</div>
+
+<div class="sec" id="s9">
+  <div class="sec-hdr"><div class="sec-num">09</div><h2 class="sec-title">Data Retention</h2></div>
+  <div class="sec-body">
+    <p>We retain your data only for as long as your account is active. Upon account deletion, all associated data is permanently deleted immediately.</p>
+  </div>
+</div>
+
+  <div class="sec" id="s10">
+    <div class="sec-hdr"><div class="sec-num">10</div><h2 class="sec-title">Your Rights</h2></div>
+    <div class="sec-body">
+      <p>Depending on your region, you may have the right to:</p>
+      <ul class="pl">
+        <li>Access, update, or delete your information</li>
+        <li>Request data correction or portability</li>
+        <li>Withdraw consent for certain processing activities</li>
+        <li>Restrict certain processing activities</li>
+      </ul>
+      <p>To exercise these rights, contact us at <a href="mailto:support.cvpilotai@gmail.com" style="color:var(--mid);font-weight:500;">support@cvpilotai.com</a>.</p>
+    </div>
+  </div>
+
+  <div class="sec" id="s11">
+    <div class="sec-hdr"><div class="sec-num">11</div><h2 class="sec-title">Data Security</h2></div>
+    <div class="sec-body">
+      <p>We implement reasonable administrative, technical, and organizational security measures including:</p>
+      <ul class="pl">
+        <li>Secure authentication via Firebase Auth</li>
+        <li>Encrypted communications (HTTPS/TLS)</li>
+        <li>Role-based access controls</li>
+        <li>Cloud security protections and monitoring</li>
+        <li>Abuse prevention systems</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="sec" id="s12">
+    <div class="sec-hdr"><div class="sec-num">12</div><h2 class="sec-title">Children's Privacy</h2></div>
+    <div class="sec-body">
+      <div class="box">CVPilot AI is <strong>not intended for children under the age of 13</strong>. We do not knowingly collect personal information from children. If we become aware that a child has provided personal information, we will take reasonable steps to delete it promptly.</div>
+    </div>
+  </div>
+
+<div class="sec" id="s13">
+  <div class="sec-hdr"><div class="sec-num">13</div><h2 class="sec-title">International Data Transfers</h2></div>
+  <div class="sec-body">
+    <p>CVPilot AI serves users globally. Your information may be processed or stored on servers outside your country of residence.</p>
+    <p>By using the app, you consent to such transfers. We ensure your information remains protected to the same standard regardless of where it is processed.</p>
+  </div>
+</div>
+
+  <div class="sec" id="s14">
+    <div class="sec-hdr"><div class="sec-num">14</div><h2 class="sec-title">Third-Party Services</h2></div>
+    <div class="sec-body">
+      <p>The app integrates with the following third-party services, each operating under their own privacy policies:</p>
+      <ul class="pl">
+        <li>Google Firebase — authentication, database, analytics, crash reporting</li>
+        <li>Google AdMob — advertising for free-tier users</li>
+        <li>Google Play Services — payments and subscriptions</li>
+        <li>OpenAI API or Google Gemini — AI content generation</li>
+        <li>OneSignal — push notifications</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="sec" id="s15">
+    <div class="sec-hdr"><div class="sec-num">15</div><h2 class="sec-title">Account Deletion</h2></div>
+    <div class="sec-body">
+      <p>You may request account deletion via <strong>Settings → Delete Account</strong> inside the app, or by contacting our support team.</p>
+      <p>Upon deletion, account data will be permanently removed. Some records may be retained for legal, fraud prevention, or operational purposes where permitted by law.</p>
+    </div>
+  </div>
+
+  <div class="sec" id="s16">
+    <div class="sec-hdr"><div class="sec-num">16</div><h2 class="sec-title">Your Responsibilities</h2></div>
+    <div class="sec-body">
+      <ul class="pl">
+        <li>Review all AI-generated resume content before submitting job applications</li>
+        <li>Ensure the accuracy of information you submit through the app</li>
+        <li>Protect your account credentials and report unauthorized access promptly</li>
+        <li>Avoid including highly sensitive personal information in prompts or resume fields</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="sec" id="s17">
+    <div class="sec-hdr"><div class="sec-num">17</div><h2 class="sec-title">Changes to This Privacy Policy</h2></div>
+    <div class="sec-body">
+      <p>We may update this Privacy Policy periodically to reflect changes in our practices, services, or legal requirements. Changes become effective when published on this page.</p>
+      <p>We encourage users to review this policy regularly. Continued use of the app after changes are published constitutes acceptance of the updated policy.</p>
+    </div>
+  </div>
+
+  <div class="sec" id="s18">
+    <div class="sec-hdr"><div class="sec-num">18</div><h2 class="sec-title">Consent</h2></div>
+    <div class="sec-body">
+      <p>By using CVPilot AI, you acknowledge that you have read and understood this Privacy Policy and agree to its terms.</p>
+      <div class="box g">CVPilot AI is designed to comply with applicable <strong>Google Play policies</strong> relating to user data, account deletion, advertising, subscription transparency, permissions usage, AI-generated content, and data safety requirements.</div>
+    </div>
+  </div>
+
+  <div class="contact">
+    <div class="contact-ico">CP</div>
+    <h3>Questions about your privacy?</h3>
+    <p>Our team is happy to help with any questions about this policy or your data.</p>
+    <a href="mailto:support@cvpilotai.com">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+      support@cvpilotai.com
+    </a>
+  </div>
+
+</div>
+
+<footer>
+  <div class="ft-brand">CVPilot <span>AI</span></div>
+  <div class="ft-txt">
+    &copy; 2026 CVPilot AI. All rights reserved.
+    &nbsp;·&nbsp;
+    <a href="mailto:support@cvpilotai.com.">support@cvpilotai.com</a>
+    &nbsp;·&nbsp; Effective May 17, 2026
+  </div>
+</footer>
+
+</body>
+</html>
